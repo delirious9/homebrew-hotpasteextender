@@ -4,7 +4,7 @@ class Hotpasteextender < Formula
   desc "macOS menu bar app for instant text pasting via global hotkeys"
   homepage "https://github.com/delirious9/hotpasteextender"
   url "https://github.com/delirious9/hotpasteextender/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "21000f41439ea4a8695cbf06928d591865f805431b7a64605b78a0c8c0c4ba3c"
+  sha256 "b6ae40d4d2b1a1dc1b9f87cb1703eddf27d7cc11756dded08557fe861e57e84a"
   license "MIT"
 
   depends_on "python@3.11"
